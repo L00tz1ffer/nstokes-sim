@@ -26,3 +26,7 @@ Zusätzlich die Browserkonsole auf Laufzeitfehler kontrollieren. Bildwiederholra
 Nicht durchgeführt. Das Modell enthält keine experimentellen Messdaten, keine vollständige Navier-Stokes-Lösung und keine Higgs-Feld- oder Raumzeitberechnung. Numerische Konvergenz, Energieerhaltung des gekoppelten Systems und physikalische Tragfähigkeit der Öffnungsregel sind offen.
 
 Ergebnisse künftiger Tests sollten mit Commit-SHA, Browser/Version, Betriebssystem, Bildschirmgröße, Parametern, Soll-/Ist-Verhalten und gegebenenfalls Messdaten dokumentiert werden.
+
+## Regression des Lesbarkeitsrefactorings
+
+Vergleich der JavaScript-Domain vor und nach Commit e514c685ec38c9efa2ff43fa9277a33fc7af5024: 486 Kombinationen aus Anfangstempo (0.5, 1, 2), Beschleunigung (0, 0.3, 0.8), Kopplung (0, 0.4, 1), Öffnungszeitkonstante (0.3, 1.5, 3), aktiviertem/deaktiviertem Übergang und Drehimpuls (0, 1, 3). Je 101 gleichmäßig verteilte Zeitpunkte, insgesamt 49.086 Zustände. Verglichen wurden Weg, Radius, Öffnungsanteil, Geschwindigkeit, Abstand, vorzeichenbehafteter Abstand, Druckantrieb, Druckdosis sowie alle drei Heatmap-Größen und Farben. Maximale absolute numerische Abweichung: 2.7000623958883807e-12; keine Phasen- oder Farbabweichungen. Alle 437 HTML-Tags stimmen in Reihenfolge und Inhalt überein. Das ist ein Domain-Regressionsvergleich, kein visueller Browser- oder Mobilgerätetest.
