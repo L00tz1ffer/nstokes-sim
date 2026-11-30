@@ -26,3 +26,7 @@ Hauptansicht mit Simulation, Messwerten, aktueller Phase und Transportsteuerung.
 ## Mögliche Weiterentwicklung
 
 Bei wachsendem Umfang können Domain, Application, Presentation und Tests in eigene ES-Module aufgeteilt werden. Aktuell existieren keine separaten Build-Module, keine API und keine Datenbank. Die Modellkonstanten sind im Quellcode definiert; die Dokumentation ist keine zusätzliche zur Laufzeit geladene Konfiguration.
+
+## Lesbarkeitskonventionen
+
+Vier Leerzeichen pro Einrückungsebene, aussagekräftige englische Variablennamen, separate Anweisungen pro Zeile, Kommentare zur Modellmotivation und den Verantwortlichkeiten. MODEL bündelt die wesentlichen Modellkonstanten. App trennt Heatmap, Messwerte und Formeln in eigene Methoden; VortexRenderer trennt Projektion, Kamera und Linienzeichnung. HTML und CSS sind strukturiert formatiert. Die Anwendung bleibt absichtlich eine einzige offline lauffähige HTML-Datei.
