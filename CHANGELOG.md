@@ -17,3 +17,9 @@
 - 1.x: ursprüngliche Wirbelvisualisierung; anschließend Umstellung auf ein einziges Ausgangssystem mit erst entstehender Passage.
 
 Die früheren Stände sind hier als Entwicklungsübersicht beschrieben, nicht als separate Releases oder rekonstruierte Git-Historie.
+
+## 4.0 – Lesbarkeitsrefactoring
+
+- HTML und CSS strukturiert formatiert; JavaScript mit aussagekräftigen Namen, zentralen Modellkonstanten, dokumentierten Verantwortlichkeiten und kleineren UI-Methoden neu organisiert.
+- Eigenständige HTML-Datei und bestehende Modellregeln erhalten; Fokusnavigation berücksichtigt jetzt auch Links im Theorie-Drawer.
+- Regression: 486 Parameterkombinationen mit je 101 Zeitpunkten (49.086 Zustände), unveränderte Phasen und Heatmap-Farben; maximale absolute Abweichung der verglichenen numerischen Werte ca. 2,7 × 10⁻¹². Kein neuer Browser-Laufzeittest.
